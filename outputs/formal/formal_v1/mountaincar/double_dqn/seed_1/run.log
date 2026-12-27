@@ -13,3 +13,10 @@
 [double_dqn|MountainCar-v0|seed 1] step 120000: eval mean_return=-198.400 success=0.10
 [double_dqn|MountainCar-v0|seed 1] step 130000: eval mean_return=-121.300 success=1.00
 [double_dqn|MountainCar-v0|seed 1] step 140000: eval mean_return=-145.600 success=0.50
+[double_dqn|MountainCar-v0|seed 1] step 150000: eval mean_return=-145.400 success=0.50
+[double_dqn|MountainCar-v0|seed 1] step 160000: eval mean_return=-101.900 success=1.00
+[double_dqn|MountainCar-v0|seed 1] step 170000: eval mean_return=-103.500 success=1.00
+[double_dqn|MountainCar-v0|seed 1] step 180000: eval mean_return=-121.100 success=1.00
+[double_dqn|MountainCar-v0|seed 1] step 190000: eval mean_return=-181.100 success=0.30
+[double_dqn|MountainCar-v0|seed 1] step 200000: eval mean_return=-105.100 success=1.00
+[double_dqn|MountainCar-v0|seed 1] completed: final(last) mean_return=-105.233 success_rate=1.00

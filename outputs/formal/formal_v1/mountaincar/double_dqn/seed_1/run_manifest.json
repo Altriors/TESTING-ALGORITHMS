@@ -22,10 +22,41 @@
   "created_at": "2026-12-25T19:41:22",
   "env": "MountainCar-v0",
   "env_slug": "mountaincar",
-  "env_steps": 0,
-  "episodes": 0,
+  "env_steps": 200000,
+  "episodes": 1225,
   "experiment_name": "formal_v1",
-  "gradient_updates": 0,
+  "files": {
+    "checkpoints/best.pt": {
+      "bytes": 73941,
+      "sha256": "45452c1f6b4afb4ebf70c78442ccb8082278992d440fb0a98eafb1e13b421ad7"
+    },
+    "checkpoints/last.pt": {
+      "bytes": 5018502,
+      "sha256": "569ed9b0e4132e8089e1dc023017236fdbe662f31b5a4a92053489ec6eae410b"
+    },
+    "config.yaml": {
+      "bytes": 1583,
+      "sha256": "5f908884eb93cd8294ad5d34718c4539cc16ac8105b6bdd28d1ff24bdf6b87dc"
+    },
+    "episodes.csv": {
+      "bytes": 48394,
+      "sha256": "ebffd0b664d8500373ce2a5a744414880381d17b4dd8113c45da4fcada409801"
+    },
+    "eval.csv": {
+      "bytes": 1932,
+      "sha256": "ee08e9df1149d58b1b284dad2c2ab5edd78108077923d2f5e2219a2af91558b0"
+    },
+    "final_eval.json": {
+      "bytes": 4495,
+      "sha256": "616f3337120d7b13d73c85754065c99667530b175452740c0c56e52d7a5ec133"
+    },
+    "train_log.csv": {
+      "bytes": 4655,
+      "sha256": "b88740beb6834aae67ff447e1857ab944f9d57f1b62f3bd48793a24b9b9ccea4"
+    }
+  },
+  "finished_at": "2026-12-25T19:56:06",
+  "gradient_updates": 199001,
   "kind": "formal",
   "n_parameters": 17283,
   "n_quantum_parameters": 0,
@@ -33,10 +64,10 @@
   "resume_steps": [],
   "resumed_without_replay": false,
   "runtime_seconds": {
-    "eval": 0.0,
-    "io": 0.0,
-    "total": 0.001,
-    "train": 0.0
+    "eval": 16.01,
+    "io": 0.431,
+    "total": 884.229,
+    "train": 867.733
   },
   "schema_version": 1,
   "seed": 1,
@@ -49,7 +80,7 @@
     "pyyaml": "6.0.4",
     "torch": "2.15.0+cpu"
   },
-  "status": "running",
+  "status": "completed",
   "total_steps_budget": 200000,
-  "updated_at": "2026-12-25T19:41:22"
+  "updated_at": "2026-12-25T19:56:06"
 }
